@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Muntazir Fatima! 👋
 
-<!--
-**Muntazirfatima175/Muntazirfatima175** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student 💻
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about learning programming and building new things.
+
+### 🌱 Currently Learning
+- Java Programming
+- Object-Oriented Programming (OOP)
+- C++ Programming
+- Data Structures
+- Web Development
+- Software Engineering Concepts
+
+### 💻 Technical Skills
+- Java
+- C++
+- HTML & CSS
+- Git & GitHub
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build real-world projects.
+- Practice problem-solving.
+- Become a skilled Software Engineer.
+
+### 📂 My Projects
+I will be sharing my university assignments,
+programming exercises, and personal projects here.
+
+### 📫 Connect With Me
+- GitHub: Muntazirfatima175
+
+Thanks for visiting my profile! 😊
